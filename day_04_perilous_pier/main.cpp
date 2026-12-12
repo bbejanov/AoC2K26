@@ -66,9 +66,8 @@ int main(int argc, char *argv[])
 
     do
     {
-        std::ifstream in;
         std::string fname = (debug) ? argv[1] : "input.txt";
-        in.open(fname);
+        std::ifstream in(fname);
         if (in.is_open() == false)
         {
             std::cerr << "Failed to open input file " << fname << "\n";
@@ -94,7 +93,25 @@ int main(int argc, char *argv[])
         total_cost += cost;
     }
 
-    std::cout << "Total cost = " << total_cost << "\n";
+    std::cout << "\nCost part 1 = " << total_cost << "\n";
+
+    // ######################################################################
+    //    PART 2
+    // ######################################################################
+
+    std::string one_barcode;
+    for (const auto &barcode : barcodes)
+    {
+        one_barcode += barcode;
+    }
+
+    const std::string one_command = print_command(one_barcode);
+    const unsigned one_cost = one_command.length();
+    if (debug)
+        std::cout << "\n"
+                  << one_barcode << "\n"
+                  << "=> " << one_cost << " >" << one_command << "<\n";
+    std::cout << "\nCost part 2 = " << one_cost << "\n";
 
     return 0;
 }
