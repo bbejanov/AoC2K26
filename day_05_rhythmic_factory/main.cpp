@@ -7,6 +7,7 @@
 #include <sstream>
 #include <map>
 #include <tuple>
+#include <set>
 
 #include <cassert>
 
@@ -18,7 +19,7 @@ bool validate_input_(const std::string &line)
 class Button
 {
 public:
-    virtual unsigned &press(unsigned &display) const = 0;
+    virtual unsigned press(unsigned display) const = 0;
     virtual ~Button(void) {};
     virtual const char *c_str() const = 0;
 };
@@ -26,7 +27,7 @@ public:
 class NoPressBtn : public Button
 {
 public:
-    unsigned &press(unsigned &display) const override { return display; }
+    unsigned press(unsigned display) const override { return display; }
     const char *c_str() const { return "[]"; }
 };
 
@@ -35,12 +36,7 @@ class AppendBtn : public Button
 public:
     unsigned number;
     AppendBtn(unsigned n) : number(n) {}
-    unsigned &press(unsigned &display) const override
-    {
-        display *= 10;
-        display += number;
-        return display;
-    }
+    unsigned press(unsigned display) const override { return display * 10 + number; }
     const char *c_str() const
     {
         static char buffer[50];
@@ -54,7 +50,7 @@ class MulBtn : public Button
 public:
     unsigned number;
     MulBtn(unsigned n) : number(n) {}
-    unsigned &press(unsigned &display) const override { return display *= number; }
+    unsigned press(unsigned display) const override { return display * number; }
     const char *c_str() const
     {
         static char buffer[50];
@@ -68,7 +64,7 @@ class DivBtn : public Button
 public:
     unsigned number;
     DivBtn(unsigned n) : number(n) {}
-    unsigned &press(unsigned &display) const override { return display /= number; }
+    unsigned press(unsigned display) const override { return display / number; }
     const char *c_str() const
     {
         static char buffer[50];
@@ -82,7 +78,7 @@ class ReplBtn : public Button
 public:
     unsigned from, to;
     ReplBtn(unsigned f, unsigned t) : from(f), to(t) {}
-    unsigned &press(unsigned &display) const override
+    unsigned press(unsigned display) const override
     {
         std::stack<unsigned> digits;
         do
@@ -109,7 +105,7 @@ public:
 class OctBtn : public Button
 {
 public:
-    unsigned &press(unsigned &display) const override
+    unsigned press(unsigned display) const override
     {
         std::stack<unsigned> digits;
         do
@@ -130,7 +126,7 @@ public:
 class BkspBtn : public Button
 {
 public:
-    unsigned &press(unsigned &display) const override { return display /= 10; }
+    unsigned press(unsigned display) const override { return display / 10; }
     const char *c_str() const { return "[bksp]"; }
 };
 
@@ -161,36 +157,24 @@ int main(int argc, char *argv[])
     // TESTS
     do
     {
-        unsigned display;
-        {
-            display = 1234321;
-            assert(NoPressBtn().press(display) == display);
-            assert(NoPressBtn().press(display) == display);
-            assert(NoPressBtn().press(display) == display);
-            assert(NoPressBtn().press(display) == display);
-            display = 0;
-            assert(AppendBtn(3).press(display) == 3);
-            assert(AppendBtn(3).press(display) == 33);
-            display = 0;
-            assert(MulBtn(11).press(display) == 0);
-            display = 123;
-            assert(MulBtn(11).press(display) == 1353);
-            display = 118;
-            assert(DivBtn(7).press(display) == 16);
-            assert(DivBtn(7).press(display) == 2);
-            assert(DivBtn(7).press(display) == 0);
-            display = 101;
-            assert(ReplBtn(1, 8).press(display) == 808);
-            display = 0;
-            assert(ReplBtn(0, 8).press(display) == 8);
-            display = 123;
-            assert(OctBtn().press(display) == 173);
-            assert(OctBtn().press(display) == 255);
-            display = 26;
-            assert(BkspBtn().press(display) == 2);
-            assert(BkspBtn().press(display) == 0);
-            assert(BkspBtn().press(display) == 0);
-        }
+        assert(NoPressBtn().press(1234321) == 1234321);
+        assert(NoPressBtn().press(1234321) == 1234321);
+        assert(NoPressBtn().press(1234321) == 1234321);
+        assert(NoPressBtn().press(1234321) == 1234321);
+        assert(AppendBtn(3).press(0) == 3);
+        assert(AppendBtn(3).press(3) == 33);
+        assert(MulBtn(11).press(0) == 0);
+        assert(MulBtn(11).press(123) == 1353);
+        assert(DivBtn(7).press(118) == 16);
+        assert(DivBtn(7).press(16) == 2);
+        assert(DivBtn(7).press(2) == 0);
+        assert(ReplBtn(1, 8).press(101) == 808);
+        assert(ReplBtn(0, 8).press(0) == 8);
+        assert(OctBtn().press(123) == 173);
+        assert(OctBtn().press(173) == 255);
+        assert(BkspBtn().press(26) == 2);
+        assert(BkspBtn().press(2) == 0);
+        assert(BkspBtn().press(0) == 0);
     } while (false);
 
     // PARSE INPUT BUTTONS
@@ -254,17 +238,13 @@ int main(int argc, char *argv[])
 
     for (const Button *b1 : buttons)
     {
-        unsigned d1 = 0;
-        b1->press(d1);
+        const unsigned d1 = b1->press(0);
         for (const Button *b2 : buttons)
         {
-            unsigned d2 = d1;
-            b2->press(d2);
+            const unsigned d2 = b2->press(d1);
             for (const Button *b3 : buttons)
             {
-                unsigned d3 = d2;
-                b3->press(d3);
-                // decltype(A)::mapped_type::value_type btns{b1, b2, b3};
+                const unsigned d3 = b3->press(d2);
                 if (A.contains(d3))
                 {
                     A[d3].push_back(std::make_tuple(b1, b2, b3));
@@ -297,6 +277,48 @@ int main(int argc, char *argv[])
 
     std::cout << "Sum part 1 = " << sum_1 << "\n";
 
+    // =======================================================================
+    // PART 2
+    // =======================================================================
+
+    // Will keep track of only values that can be reached, but not the specific
+    // button sequences
+    std::set<unsigned> B;
+    // init B with number we already know from part 1
+    for (const auto &a : A)
+    {
+        B.insert(a.first);
+    }
+    // init running sum to already known sum from part 1
+    unsigned old_sum_2;
+    unsigned sum_2 = sum_1;
+    unsigned nbtns = 3;
+    do
+    {
+        old_sum_2 = sum_2;
+        ++nbtns;
+        // iterate over the buttons and push it after each known number
+        // if the resulting number is new, add it to the list and update the sum
+        for (const auto *b : buttons)
+        {
+            for (unsigned d : B)
+            {
+                const unsigned d1 = b->press(d);
+                if (d1 > 9999)
+                    continue;
+                if (B.contains(d1))
+                    continue;
+                B.insert(d1);
+                sum_2 += d1;
+            }
+        }
+        std::cout << "Sum part 2 after " << nbtns << " pressed = " << sum_2 << " (" << B.size() << " numbers reachable)\n";
+        // stop when we have not added any new numbers to the list
+    } while ((sum_2 > old_sum_2) && (nbtns < 15));
+
+    std::cout << "Sum part 2 = " << sum_2 << " with " << B.size() << " reachable numbers\n\n";
+
+    // FREE MEMORY
     for (const Button *btn : buttons)
     {
         if (btn)
