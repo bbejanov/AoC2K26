@@ -9,7 +9,7 @@
         "type": "cppdbg",
         "request": "launch",
         "program": "${workspaceFolder}/${relativeFileDirname}/main",
-        "args": ["test.txt"],
+        "args": ["input.txt"],
         "stopAtEntry": false,
         "cwd": "${workspaceFolder}/${relativeFileDirname}",
         "environment": [],
