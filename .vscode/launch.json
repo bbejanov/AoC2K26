@@ -9,7 +9,7 @@
         "type": "cppdbg",
         "request": "launch",
         "program": "${workspaceFolder}/${relativeFileDirname}/main",
-        "args": ["test_bug.txt"],
+        "args": ["test.txt"],
         "stopAtEntry": false,
         "cwd": "${workspaceFolder}/${relativeFileDirname}",
         "environment": [],
