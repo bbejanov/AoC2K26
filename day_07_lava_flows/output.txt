@@ -1,0 +1,1032 @@
+Lines read from input.txt: 828
+Duplicate name MDC
+Duplicate name JVJPQT
+Duplicate name SBVHJ
+Duplicate name RKNGW
+Duplicate name PWHM
+Duplicate name VJGJJ
+Duplicate name PPH
+Duplicate name NHB
+Duplicate name BFSCDN
+Duplicate name STH
+Duplicate name DGN
+Duplicate name SMK
+Duplicate name HJ
+Duplicate name RMWDKW
+Duplicate name JN
+Duplicate name HCNC
+Duplicate name PBTWT
+Duplicate name GPHSJ
+Duplicate name PTNVG
+Duplicate name JG
+Duplicate name VPG
+Duplicate name PT
+Duplicate name BFSCDN
+Duplicate name QW
+Duplicate name BRW
+Duplicate name SDKHHP
+Duplicate name PS
+Duplicate name VPG
+Duplicate name NN
+Duplicate name CQPWTH
+Duplicate name GTSS
+Duplicate name VDP
+Duplicate name MQG
+Duplicate name GP
+Duplicate name FDPV
+Duplicate name TJ
+Duplicate name FCPHR
+Duplicate name KTKTW
+Duplicate name DQJ
+Duplicate name MKV
+Duplicate name GRV
+Duplicate name RQS
+Duplicate name VDFTH
+Duplicate name WNVK
+Duplicate name RRDQKR
+Duplicate name PVPR
+Duplicate name GDBKQM
+Duplicate name KVW
+Duplicate name NFPNM
+Duplicate name GFMFH
+Duplicate name QF
+Duplicate name WCC
+Duplicate name TM
+Duplicate name GTKK
+Duplicate name WNNNHK
+Duplicate name PNFF
+Duplicate name GVKVD
+Duplicate name DJGHMS
+Duplicate name VC
+Duplicate name TKWSQV
+Duplicate name KFFPW
+Duplicate name CRR
+Duplicate name KTWBBF
+Duplicate name JCKC
+Duplicate name FJGMSJ
+Duplicate name PF
+Duplicate name NN
+Duplicate name MCD
+Duplicate name TTK
+Duplicate name KG
+Duplicate name VVRP
+Duplicate name NCQT
+Duplicate name DCSPWV
+Duplicate name PTNVG
+Duplicate name PVPCWV
+Duplicate name TWNRW
+Duplicate name WDP
+Duplicate name RTVKC
+Duplicate name JMD
+Duplicate name MJW
+Duplicate name VNK
+Duplicate name DNPTG
+Duplicate name RRDQKR
+Duplicate name MHFBGD
+Duplicate name VJHWD
+Duplicate name MPBGSC
+Duplicate name JWPF
+Duplicate name MPCW
+Duplicate name JGN
+Duplicate name MHWHQH
+Duplicate name MSF
+Duplicate name J
+Duplicate name WKV
+Duplicate name GBGHW
+Duplicate name DJDGVJ
+Duplicate name NQHGR
+Duplicate name HMT
+Duplicate name JRC
+Duplicate name PRTV
+Duplicate name SRQP
+Duplicate name GFJNJ
+Duplicate name GWW
+Duplicate name TCTFK
+Duplicate name NDBT
+Duplicate name QT
+Duplicate name JFVVS
+Duplicate name SBJ
+Duplicate name MF
+Duplicate name MM
+Duplicate name PSM
+Duplicate name KFWT
+Duplicate name MK
+Duplicate name MVRG
+Duplicate name GV
+Duplicate name QQMG
+Duplicate name FH
+Duplicate name HRBWKG
+Duplicate name BKGJQW
+Duplicate name TGTDV
+Duplicate name KFWT
+Duplicate name MDDMH
+Duplicate name RGDHPG
+Duplicate name QQMG
+Duplicate name RPPHNT
+Duplicate name WFSQHT
+Duplicate name JDP
+Duplicate name VH
+Duplicate name JMD
+Duplicate name NFGKR
+Duplicate name KSMP
+Duplicate name VVCDBT
+Duplicate name BBTVCJ
+Duplicate name VHFP
+Duplicate name CRWTHF
+Duplicate name RJ
+Duplicate name KV
+Duplicate name SR
+Duplicate name PBWDVF
+Duplicate name VTK
+Duplicate name PTB
+Duplicate name VDFTH
+Duplicate name DCMTPW
+Duplicate name CCS
+Duplicate name DJRV
+Duplicate name SPNRFC
+Duplicate name GNQBS
+Duplicate name MWQFH
+Duplicate name GHHF
+Duplicate name DV
+Duplicate name QCK
+Duplicate name BMFTH
+Duplicate name VTGKB
+Duplicate name CWPPR
+Duplicate name JG
+Duplicate name FFRCWB
+Duplicate name PJJHK
+Duplicate name PMC
+Duplicate name HKMVD
+Duplicate name SFSD
+Duplicate name QVBCMH
+Duplicate name NMWPN
+Duplicate name HC
+Duplicate name DRKJ
+Duplicate name QQWTC
+Duplicate name QVSSFB
+Duplicate name DSKKW
+Duplicate name FQKFVV
+Duplicate name WMT
+Duplicate name QVTCFT
+Duplicate name DDCCQP
+Duplicate name KKWM
+Duplicate name SMPM
+Duplicate name JD
+Duplicate name CDNN
+Duplicate name MGJV
+Duplicate name CNH
+Duplicate name TKC
+Duplicate name GNGQ
+Duplicate name HKNTBR
+Duplicate name FPMDCS
+Duplicate name DWDSC
+Duplicate name WWPDBN
+Duplicate name GBC
+Duplicate name QCP
+Duplicate name CHB
+Duplicate name M
+Duplicate name NJRWQQ
+Duplicate name RKP
+Duplicate name BFCFP
+Duplicate name QQHDH
+Duplicate name PVQJHT
+Duplicate name VBNNG
+Duplicate name MV
+Duplicate name CBM
+Duplicate name PQKWTD
+Duplicate name VPDM
+Duplicate name GNGQ
+Read 631 locations from 828 lines.
+Drop BBWWJD is between DBP and WNCP. Position: unknown
+Drop BCSQDS is between ND and MGMQ. Position: unknown
+Drop BJ is between DG and CCR. Position: unknown
+Drop BJRFFB is 50,-193 from JHV. Position: unknown
+Drop BJWK is -50,193 from BHB. Position: unknown
+Drop BKD is between DMMNC and FDD. Position: unknown
+Drop BNJBB is between DRS and PK. Position: unknown
+Drop BNMHT is -32,115 from PRQBSJ. Position: unknown
+Drop BPPR is between TPSKM and FTFT. Position: unknown
+Drop BPW is 6,-154 from DK. Position: unknown
+Drop BR is between KD and N. Position: unknown
+Drop BRW is between PMPCM and RVJ. Position: unknown
+            between DVFFSJ and PMPCM
+Drop BSHQJ is between PK and DRS. Position: unknown
+Drop BVKD is between RHTWH and QPWV. Position: unknown
+Drop CBBTR is -113,299 from BBBG. Position: unknown
+Drop CBM is between DPGFBN and TVTJ. Position: unknown
+            between WPQP and QDRQ
+Drop CCW is 181,-110 from DBP. Position: unknown
+Drop CDWD is between CFWN and MMVTN. Position: unknown
+Drop CFSS is 177,410 from KTCDR. Position: unknown
+Drop CFWN is 89,61 from BGV. Position: unknown
+Drop CHB is 15,117 from QTS. Position: unknown
+            between CQQJMG and WGSBCN
+Drop CJD is between RQPHWC and JSRV. Position: unknown
+Drop CKJGC is between VPJC and BJ. Position: unknown
+Drop CMKRQN is -126,136 from QFFSGN. Position: unknown
+Drop CNH is between MSBHW and VWMFGB. Position: unknown
+            between MSBHW and SQG
+Drop CPCS is between RJVS and BT. Position: unknown
+Drop CQKC is 31,19 from TDGQ. Position: unknown
+Drop CQPWTH is between VTWHK and JPQRMB. Position: unknown
+               74,-121 from SNWMWW
+Drop CQQJMG is -321,50 from RQRFQR. Position: unknown
+Drop CRF is -83,-340 from NGM. Position: unknown
+Drop CRNP is between QBJSR and MGQ. Position: unknown
+Drop CRR is between RT and KWTMCT. Position: unknown
+            -116,-23 from CCNNJ
+Drop CRWTHF is between SWGBB and HRMB. Position: unknown
+               between RHQW and VNC
+Drop CVR is 37,-96 from GSGDQM. Position: unknown
+Drop CW is between HTCFGP and PNQJP. Position: unknown
+Drop DCMTPW is 164,5 from PQ. Position: unknown
+               between RCTQVM and JT
+Drop DCQHB is -170,-268 from NMJM. Position: unknown
+Drop DCSPWV is -103,20 from QCCHB. Position: unknown
+               between JHWJGH and SVCV
+Drop DDCCQP is -236,-206 from CVCSW. Position: unknown
+               200,-66 from NMFHSM
+Drop DHVTP is -8,29 from DKDGJD. Position: unknown
+Drop DJDGVJ is -40,152 from RQFQGK. Position: unknown
+               between JB and DGMNW
+Drop DJGHMS is between NPQ and KGKF. Position: unknown
+               between RVVFCC and KGKF
+Drop DJRV is between GPCM and BPT. Position: unknown
+             between QCJM and GVCN
+Drop DKHR is -32,115 from PRQBSJ. Position: unknown
+Drop DN is between WGSBCN and VM. Position: unknown
+Drop DNRNP is between TWC and BKD. Position: unknown
+Drop DP is -151,-2 from FPQ. Position: unknown
+Drop DQN is 288,55 from KGW. Position: unknown
+Drop DRPJK is 78,96 from WMC. Position: unknown
+Drop DV is between DFCHH and CCFTN. Position: unknown
+           between SHR and WNVJP
+Drop DVFFSJ is between SNR and JSBB. Position: unknown
+Drop DWDSC is between RQNRC and MFPSM. Position: unknown
+              between RQNRC and HWCJ
+Drop DWHP is between VD and FP. Position: unknown
+Drop DWW is -87,-181 from FCPPR. Position: unknown
+Drop FCRD is -241,54 from CMKRQN. Position: unknown
+Drop FDV is between CGC and PJTDMC. Position: unknown
+Drop FFB is between KFCSQ and BHQ. Position: unknown
+Drop FFBT is 281,92 from DKSPBM. Position: unknown
+Drop FGVM is -6,154 from WGQ. Position: unknown
+Drop FH is between BDG and KFPGJ. Position: unknown
+           -154,104 from CGKTM
+Drop FJGMSJ is between VFSV and MVV. Position: unknown
+               between WGQ and BPW
+Drop FPMDCS is -87,-181 from FCPPR. Position: unknown
+               between HVVPP and SRCSDK
+Drop FS is -169,-7 from FNT. Position: unknown
+Drop FSB is between BNG and VBFQVC. Position: unknown
+Drop FSDWM is -63,-74 from DSNG. Position: unknown
+Drop FTFT is -35,-70 from KWP. Position: unknown
+Drop FVK is -261,111 from WMKDB. Position: unknown
+Drop FWVGFV is 111,-39 from CDWD. Position: unknown
+Drop GB is 6,-146 from QTPKCV. Position: unknown
+Drop GBC is between HBW and CJH. Position: unknown
+            between PBH and CJH
+Drop GDBKQM is between HG and VKD. Position: unknown
+               -380,-70 from FS
+Drop GDG is between VBFQVC and BNG. Position: unknown
+Drop GF is between VDFDND and GKCGG. Position: unknown
+Drop GFMFH is 19,-300 from SWBQFV. Position: unknown
+              between SRKHW and FR
+Drop GHMWMW is between BPT and NHFB. Position: unknown
+Drop GHNQ is between GGQ and WWCM. Position: unknown
+Drop GHWR is -89,311 from VQWQCR. Position: unknown
+Drop GMTW is between SK and CRKBCQ. Position: unknown
+Drop GNGQ is -131,391 from PMCR. Position: unknown
+             between WJ and HRSVFQ
+             between SFSD and SPTP
+Drop GNQMKJ is between DWW and RHDDM. Position: unknown
+Drop GPCM is between JDV and MDWVWT. Position: unknown
+Drop GRV is between VQK and FPRNDS. Position: unknown
+            between VQK and BRVBG
+Drop GTSS is between MRHJ and BRVBG. Position: unknown
+             between MRHJ and BT
+Drop GV is between NDMQJF and CGKTM. Position: unknown
+           between JQWHSQ and DKDGJD
+Drop GVKVD is between RVQTH and CPPG. Position: unknown
+              between RVQTH and WTGNBQ
+Drop GWW is between PTFCS and JS. Position: unknown
+            between JS and CTMW
+Drop GWWJ is -169,-7 from FNT. Position: unknown
+Drop HC is between JT and RCTQVM. Position: unknown
+           between TCG and RWSMN
+Drop HCFTC is -179,126 from RPVPHN. Position: unknown
+Drop HCNC is between MR and RNM. Position: unknown
+             between HG and VKD
+Drop HDMHNJ is 149,-227 from HTN. Position: unknown
+Drop HFW is 35,70 from TPSKM. Position: unknown
+Drop HHPPW is 63,74 from HVKV. Position: unknown
+Drop HJ is between SFQ and PWSR. Position: unknown
+           between SRPVJ and WFK
+Drop HJM is between SG and TGBPMS. Position: unknown
+Drop HMT is between BPPR and JGWQW. Position: unknown
+            between JGWQW and FCRD
+Drop HNCHB is 180,-68 from RCKS. Position: unknown
+Drop HNTHRG is -16,117 from MKQ. Position: unknown
+Drop HPWSKQ is 170,268 from MB. Position: unknown
+Drop HQRNGR is between KWP and HFW. Position: unknown
+Drop HR is -135,233 from JRKB. Position: unknown
+Drop HRDMJ is between NMFHSM and PFBQ. Position: unknown
+Drop HRFPMF is 114,28 from RHQW. Position: unknown
+Drop HRH is between QPVJ and FK. Position: unknown
+Drop HRMB is between VKWRQM and DKVHF. Position: unknown
+Drop JB is 99,-237 from CGC. Position: unknown
+Drop JCDCDQ is 259,4 from NRPF. Position: unknown
+Drop JCKC is 113,-103 from NFDM. Position: unknown
+             216,-285 from SFSJ
+Drop JCSCB is between BCP and TV. Position: unknown
+Drop JD is 25,182 from GCRH. Position: unknown
+           25,182 from RC
+Drop JDP is between KWTMCT and RT. Position: unknown
+            between RWSMN and TCG
+Drop JFVVS is 74,-121 from SNWMWW. Position: unknown
+              between KMGK and VCHWFQ
+Drop JGVVF is -282,95 from CST. Position: unknown
+Drop JJHMB is 37,-262 from QHHFKQ. Position: unknown
+Drop JJR is -205,-13 from QDHRV. Position: unknown
+Drop JMD is between FK and QPVJ. Position: unknown
+            between VKVH and JHQC
+            between GGQ and WB
+Drop JN is 59,-306 from NTD. Position: unknown
+           between FFB and KGV
+Drop JNF is -52,-24 from GQV. Position: unknown
+Drop JQN is between DQN and GM. Position: unknown
+Drop JQWHSQ is 8,-29 from FCHRQ. Position: unknown
+Drop JR is between FPMDCS and VVRDHN. Position: unknown
+Drop JSMGB is 248,-12 from VKVT. Position: unknown
+Drop JT is between VQWR and CKJGC. Position: unknown
+Drop JTG is -127,219 from JV. Position: unknown
+Drop JVPMVN is between HDTP and DF. Position: unknown
+Drop JW is -236,-206 from CVCSW. Position: unknown
+Drop KD is 10,-48 from HMVF. Position: unknown
+Drop KDJ is -32,-7 from VCHWFQ. Position: unknown
+Drop KDVGCS is between VQWQCR and MDGC. Position: unknown
+Drop KFCSQ is between PMTSP and QFQVHC. Position: unknown
+Drop KFFPW is -259,-173 from SWGBB. Position: unknown
+              -259,-173 from FVK
+Drop KFH is between RC and JCSCB. Position: unknown
+Drop KFPGJ is 102,-27 from JH. Position: unknown
+Drop KG is between JR and PHVT. Position: unknown
+           between VKRWM and JR
+Drop KGV is between JHV and BJWK. Position: unknown
+Drop KHPMB is -40,152 from RQFQGK. Position: unknown
+Drop KHVQHR is between GMJB and QVMBD. Position: unknown
+Drop KM is between CJGMR and PQQH. Position: unknown
+Drop KMHKB is 186,-156 from FP. Position: unknown
+Drop KP is between NRWF and SHMD. Position: unknown
+Drop KQDHG is -176,161 from PMTSP. Position: unknown
+Drop KTKTW is between NPF and GCG. Position: unknown
+              between GCG and KFH
+Drop KTWBBF is between QRH and JNF. Position: unknown
+               between MGV and CDFH
+Drop KV is -261,111 from WMKDB. Position: unknown
+           between TCVBB and NGM
+Drop KVQ is 281,92 from DKSPBM. Position: unknown
+Drop KVW is between QQMC and BGV. Position: unknown
+            between KP and SKFPC
+Drop M is between PFBQ and SMBDF. Position: unknown
+          between FKBF and NBTMK
+Drop MCD is between JV and RRCQF. Position: unknown
+            between JV and DKVHF
+Drop MDGC is 89,-311 from PN. Position: unknown
+Drop MF is 109,30 from QTK. Position: unknown
+           between DP and MD
+Drop MHHWDC is -99,200 from FJGMSJ. Position: unknown
+Drop MHWHQH is between PP and JCQG. Position: unknown
+               29,-129 from CJD
+Drop MJ is between MQPNP and JHWJGH. Position: unknown
+Drop MJW is between HNCHB and MWPGVD. Position: unknown
+            between RJVS and PWSR
+Drop MK is between WMB and JBCRKM. Position: unknown
+           100,3 from SHGKNV
+Drop MKV is -34,80 from VKVT. Position: unknown
+            -34,80 from DN
+Drop MM is between TPJHT and RKJ. Position: unknown
+           between TPJHT and SKFPC
+Drop MMRB is between TVVKB and FV. Position: unknown
+Drop MMTQJ is -31,-19 from QPWPP. Position: unknown
+Drop MQPNP is 144,147 from JPQRMB. Position: unknown
+Drop MRHJ is between SHMR and TF. Position: unknown
+Drop MV is between BNJBB and FJV. Position: unknown
+           between FJV and TRBKRH
+Drop MVGJG is 216,-285 from SFSJ. Position: unknown
+Drop MVRG is between QHVWF and HMVF. Position: unknown
+             -98,-112 from BWQR
+Drop MWQFH is between BNH and GMTW. Position: unknown
+              between BNH and WGK
+Drop ND is 102,-143 from CQQFTC. Position: unknown
+Drop NDBT is between KF and RP. Position: unknown
+             between CRNP and KF
+Drop NFPBPQ is between SG and TGBPMS. Position: unknown
+Drop NHB is between WCRRR and CHTWFV. Position: unknown
+            between CHTWFV and DMQGNB
+Drop NHQ is between NRPF and FVJM. Position: unknown
+Drop NJM is between VWTHGQ and NDMQJF. Position: unknown
+Drop NKR is between QCCQD and GB. Position: unknown
+Drop NMHT is between JH and VSBK. Position: unknown
+Drop NN is between WFMKVT and JCDCDQ. Position: unknown
+           38,-333 from BCSQDS
+           -98,48 from CJCMS
+Drop NNR is between GCKTJC and DNBTND. Position: unknown
+Drop NNSJBF is between TKWSG and DRPJK. Position: unknown
+Drop NPF is between CR and CCNNJ. Position: unknown
+Drop NPQ is between MDWVWT and JDV. Position: unknown
+Drop NQHGR is -103,20 from QCCHB. Position: unknown
+              between BMQMQJ and MGQ
+Drop NRQC is 114,-151 from WCJ. Position: unknown
+Drop NRWHJ is between HVQ and VV. Position: unknown
+Drop NVN is between TKWSG and PVVG. Position: unknown
+Drop PBWDVF is between DCGDP and QW. Position: unknown
+               between ST and DCGDP
+Drop PCCMK is -157,69 from BRVBG. Position: unknown
+Drop PCJN is 189,164 from SHBPP. Position: unknown
+Drop PCKSC is -23,208 from QDRQ. Position: unknown
+Drop PF is between RG and VGW. Position: unknown
+           214,180 from KMJ
+Drop PFR is -199,-28 from FBB. Position: unknown
+Drop PGBPJQ is 91,92 from JW. Position: unknown
+Drop PGSFPD is -259,-4 from WFMKVT. Position: unknown
+Drop PHVT is between CCR and DG. Position: unknown
+Drop PHWDM is 282,-95 from QJJJSM. Position: unknown
+Drop PJTDMC is -99,237 from DGMNW. Position: unknown
+Drop PKH is between MVGJG and JSDGDV. Position: unknown
+Drop PKMM is 109,30 from QTK. Position: unknown
+Drop PMC is 149,-227 from HTN. Position: unknown
+            between RKB and CRF
+Drop PMWS is between HHPPW and DSNG. Position: unknown
+Drop PPDBND is between CCW and KH. Position: unknown
+Drop PQKWTD is between NRWF and SHMD. Position: unknown
+               between SQ and VTJVP
+Drop PR is between GQQPS and JJR. Position: unknown
+Drop PRTV is between GTBSW and JSMGB. Position: unknown
+             between GTBSW and BWRKF
+Drop PS is -159,130 from GNRVN. Position: unknown
+           -159,130 from JQN
+Drop PTB is between VMBJW and NQ. Position: unknown
+            between VMBJW and RKJCF
+Drop PTFCS is between MWPB and RMF. Position: unknown
+Drop PTNVG is between QS and JSVM. Position: unknown
+              -202,139 from SBGKC
+              between PR and JSVM
+Drop PVCRHW is between HPWSKQ and NMJM. Position: unknown
+Drop PVPCWV is between TMFRDQ and QGMFF. Position: unknown
+               between RV and QGMFF
+Drop PVPR is 281,-32 from HRJH. Position: unknown
+             between MS and WDBRP
+Drop PVQJHT is between GCRH and DQSC. Position: unknown
+               between TKRBVN and DQSC
+Drop PWG is between MVV and VFSV. Position: unknown
+Drop QBJSR is 6,-146 from QTPKCV. Position: unknown
+Drop QBRP is -146,95 from FPRNDS. Position: unknown
+Drop QCCQD is 100,3 from SHGKNV. Position: unknown
+Drop QCK is between JHHNF and NQ. Position: unknown
+            between TC and RVKG
+Drop QCP is -37,262 from NG. Position: unknown
+            between CHTWFV and MFBVC
+Drop QCSRJN is between NQD and JSDGDV. Position: unknown
+Drop QDT is -154,-259 from KWBB. Position: unknown
+Drop QFQVHC is 176,-161 from KSNKJ. Position: unknown
+Drop QHVWF is -10,48 from N. Position: unknown
+Drop QPWV is 23,52 from TDSSPR. Position: unknown
+Drop QQHDH is between JPNWCV and NB. Position: unknown
+              between NB and QBRP
+Drop QQMC is -89,-61 from MMVTN. Position: unknown
+Drop QS is between PCKSC and CQWR. Position: unknown
+Drop QT is between BBBG and RK. Position: unknown
+           between SWBWHF and MMK
+Drop QVBCMH is -96,-289 from FB. Position: unknown
+               between PTBFKK and HCC
+Drop QVT is -96,-289 from FB. Position: unknown
+Drop QVTCFT is 70,10 from GDG. Position: unknown
+               70,10 from JPNWCV
+Drop RBBJQ is 205,13 from GQQPS. Position: unknown
+Drop RBBR is between BHB and BJRFFB. Position: unknown
+Drop RBG is between QWQWNV and SRJP. Position: unknown
+Drop RG is -303,215 from PFBQ. Position: unknown
+Drop RGDHPG is between THR and GHNQ. Position: unknown
+               between PP and JCQG
+Drop RGGSKC is between KQDHG and KSNKJ. Position: unknown
+Drop RHDDM is between PHWDM and CST. Position: unknown
+Drop RJ is between DK and FGVM. Position: unknown
+           between DHVTP and FCHRQ
+Drop RK is 113,-299 from SDFCKN. Position: unknown
+Drop RKJ is between PTBFKK and HCC. Position: unknown
+Drop RKNGW is -183,-262 from BQJCV. Position: unknown
+              -183,-262 from PJGQJS
+Drop RKP is between SRPVJ and WFK. Position: unknown
+            between PQQH and CJGMR
+Drop RM is 168,123 from FJ. Position: unknown
+Drop RMQ is 58,87 from QWQWNV. Position: unknown
+Drop RMQBV is between QTV and CFSS. Position: unknown
+Drop RNC is 95,-13 from QDT. Position: unknown
+Drop RP is between MJNFQ and PQV. Position: unknown
+Drop RPPHNT is between JRKB and WMT. Position: unknown
+               -119,140 from NHQ
+Drop RQPHWC is 204,466 from SWCF. Position: unknown
+Drop RQVDTG is between WJ and HRSVFQ. Position: unknown
+Drop RRBBH is -37,96 from WMPG. Position: unknown
+Drop RRCQF is between VT and FBB. Position: unknown
+Drop RRDQ is between TC and RVKG. Position: unknown
+Drop RRDQKR is -184,239 from BMQMQJ. Position: unknown
+               -184,239 from VR
+               -275,138 from NVFNMW
+Drop RTVKC is 118,-166 from MS. Position: unknown
+              between WHPJ and FPQ
+Drop RV is between PVVG and TKWSG. Position: unknown
+Drop RVG is 59,-306 from NTD. Position: unknown
+Drop RVJ is between BWQR and DWHP. Position: unknown
+Drop SBVHJ is between SK and CRKBCQ. Position: unknown
+              between QCP and QHHFKQ
+Drop SDKHHP is between JFCGM and RPVPHN. Position: unknown
+               -83,-303 from MDCWS
+Drop SFQ is between CR and WV. Position: unknown
+Drop SGJHJQ is between BWQR and QTW. Position: unknown
+Drop SHR is 259,291 from FV. Position: unknown
+Drop SMBDF is 303,-215 from VGW. Position: unknown
+Drop SMPM is between RMF and HJJQ. Position: unknown
+             between HJJQ and DNRNP
+Drop SMTCK is between GHGTF and CCGCF. Position: unknown
+Drop SPWTHN is -131,391 from PMCR. Position: unknown
+Drop SQG is between MMK and SWBWHF. Position: unknown
+Drop SR is between FT and BWRKF. Position: unknown
+           between MMRB and FT
+Drop SRJP is -58,-87 from SVK. Position: unknown
+Drop STH is between GNQMKJ and KBR. Position: unknown
+            between WBT and KBR
+Drop STN is between PN and GHWR. Position: unknown
+Drop SWKB is -288,-55 from GM. Position: unknown
+Drop TCG is between HHK and GHGTF. Position: unknown
+Drop TCTFK is between RNM and MR. Position: unknown
+              215,-38 from NWJQRM
+Drop TCVBB is 83,340 from RKB. Position: unknown
+Drop TF is between SM and WWDRKG. Position: unknown
+Drop TGQN is -177,-410 from QTV. Position: unknown
+Drop TJ is 163,214 from MWPGVD. Position: unknown
+           163,214 from MDPTP
+Drop TKQBCQ is between FSDWM and HVKV. Position: unknown
+Drop TKRBVN is -63,75 from TRBKRH. Position: unknown
+Drop TKRRD is 214,180 from KMJ. Position: unknown
+Drop TKWSQV is between FDV and GF. Position: unknown
+               180,-68 from RCKS
+Drop TMFRDQ is between CDFH and MGV. Position: unknown
+Drop TNTF is between NBTMK and FKBF. Position: unknown
+Drop TRSHS is -204,-466 from JSRV. Position: unknown
+Drop TSH is 76,28 from SRKHW. Position: unknown
+Drop TTK is between CQQFTC and PCJN. Position: unknown
+            between CQKC and QPWPP
+Drop TVNV is between CW and SPWTHN. Position: unknown
+Drop TVTF is between RBBJQ and QDHRV. Position: unknown
+Drop TVTJ is between MMTQJ and TDGQ. Position: unknown
+Drop TVVKB is -259,-291 from WNVJP. Position: unknown
+Drop TWNRW is between WQMV and BRFTC. Position: unknown
+              -167,-329 from SRKHW
+Drop TWVWSF is -23,-52 from RHTWH. Position: unknown
+Drop VBNNG is between FCMWGJ and KMGK. Position: unknown
+              between CPCS and FCMWGJ
+Drop VC is 215,-38 from NWJQRM. Position: unknown
+           between WDSS and BD
+Drop VD is -186,156 from JBQ. Position: unknown
+Drop VDFTH is between SCDKV and MKQ. Position: unknown
+              between RVG and RBTKV
+              -25,19 from GNRVN
+Drop VDP is between CNCVVG and VM. Position: unknown
+            between KWDFC and CNCVVG
+Drop VFN is between SWKB and KGW. Position: unknown
+Drop VG is between RRBBH and GSGDQM. Position: unknown
+Drop VH is 236,50 from CKJGC. Position: unknown
+           between JFCGM and RPVPHN
+Drop VHFP is -155,313 from BVKD. Position: unknown
+             -155,313 from QCTK
+Drop VJHWD is between PVCRHW and DWP. Position: unknown
+              between RGGSKC and DWP
+Drop VKRWM is between JHWJGH and SVCV. Position: unknown
+Drop VKWRQM is between VR and MFPSM. Position: unknown
+Drop VMGRVV is between PJGQJS and DJ. Position: unknown
+Drop VNC is -151,-259 from BD. Position: unknown
+Drop VNK is -93,-236 from RGHSQN. Position: unknown
+            -93,-236 from NHFB
+Drop VPDM is between DPHBS and GHMWMW. Position: unknown
+             between MGMQ and DPHBS
+Drop VPJC is 214,-71 from CCGHD. Position: unknown
+Drop VSBK is -102,27 from BDG. Position: unknown
+Drop VSCQCB is 191,-68 from PVPR. Position: unknown
+Drop VT is 199,28 from BQ. Position: unknown
+Drop VTJVP is 5,-159 from GGQ. Position: unknown
+Drop VTK is between SNR and JSBB. Position: unknown
+            between CCFTN and DFCHH
+Drop VTWHK is -144,-147 from BDF. Position: unknown
+Drop VVCDBT is 121,-167 from KHVQHR. Position: unknown
+               121,-167 from TKQBCQ
+Drop VVRP is -184,187 from STN. Position: unknown
+             -184,187 from HQ
+Drop VWB is between TDSSPR and TWVWSF. Position: unknown
+Drop VWTHGQ is between BQ and PFR. Position: unknown
+Drop WBT is 78,96 from WMC. Position: unknown
+Drop WCC is between SVK and RMQ. Position: unknown
+            between BDF and MQPNP
+Drop WDBRP is -349,-200 from PBH. Position: unknown
+Drop WDSS is 151,259 from RHQW. Position: unknown
+Drop WFSQHT is between KJRRTC and QSD. Position: unknown
+               between KJRRTC and FSB
+Drop WH is between CBBTR and SDFCKN. Position: unknown
+Drop WHPJ is 151,2 from MD. Position: unknown
+Drop WJWFVC is 306,-82 from TF. Position: unknown
+Drop WKVTCK is -16,-31 from RVJ. Position: unknown
+Drop WMB is between HJM and FMGJFR. Position: unknown
+Drop WMT is between SHBNJ and KF. Position: unknown
+            135,-233 from QVDTP
+Drop WNCP is -181,110 from KH. Position: unknown
+Drop WNNNHK is -9,-63 from NPNQNP. Position: unknown
+               -9,-63 from FRKGD
+Drop WNVK is 184,195 from KM. Position: unknown
+             184,195 from SM
+Drop WPQP is 23,-208 from CQWR. Position: unknown
+Drop WTGNBQ is between MKQ and ST. Position: unknown
+Drop WV is -85,-130 from RBTKV. Position: unknown
+Drop WWCM is -5,159 from SQ. Position: unknown
+Drop WWDRKG is between KVQ and WMB. Position: unknown
+Drop WWPDBN is between NRPF and PGSFPD. Position: unknown
+               between WMPG and CVR
+Drop WWQVDJ is 100,136 from NQHGR. Position: unknown
+Drop X is between BR and TKRRD. Position: unknown
+Kept 291 useful locations.
+
+B is between BDWW and THVQH. Position: 17852,14940
+BBB is 127,-42 from HCN. Position: unknown
+BBFH is at 10729,10575. Position: unknown
+BBTVCJ is between PPDBND and TNTF. Position: unknown
+          between SWCF and TRSHS
+BDQC is -214,-78 from FQKFVV. Position: unknown
+BDVT is at 17795,15563. Position: 17795,15563
+BDWW is at 18229,14669. Position: 18229,14669
+BFCFP is at 11070,11181. Position: unknown
+         between PDMW and GWWJ
+BFSCDN is 222,-349 from GFM. Position: unknown
+          222,-349 from KBMTFP
+          75,-91 from KHC
+BFTGT is 170,257 from WFRV. Position: 18104,15539
+BG is -114,151 from RM. Position: unknown
+BHMB is -114,37 from NJM. Position: unknown
+BJW is at 10104,10221. Position: unknown
+BKGJQW is -31,185 from VN. Position: unknown
+          -31,185 from RGHSQN
+BMFTH is at 10896,10373. Position: unknown
+         113,-103 from NFDM
+BNSN is 81,51 from CCRVFF. Position: 17881,15511
+BQQPSJ is -30,-27 from CCQQ. Position: 16963,15362
+BQVNFG is at 16845,15092. Position: 16845,15092
+BTSKMW is between JNJWG and TN. Position: 18372,15282
+BVTKMW is at 10228,11818. Position: unknown
+BWGG is at 16998,14965. Position: 16998,14965
+C is between BDVT and WK. Position: 17846,15531
+CBCFKB is between JTTTGK and WCJSQ. Position: unknown
+CCQQ is between GDFS and BQVNFG. Position: 16993,15389
+CCRVFF is at 17800,15460. Position: 17800,15460
+CCS is -95,-50 from WJWFVC. Position: unknown
+       -95,-50 from THR
+CCTNQ is at 17278,15575. Position: 17278,15575
+CD is between TG and TWN. Position: 17212,15191
+CDNN is 47,-299 from SW. Position: unknown
+        between VWMFGB and HQ
+CF is -46,-303 from RFH. Position: 17562,15281
+CG is between FKW and KC. Position: 18261,15373
+CGQ is -22,-182 from WWPDBN. Position: unknown
+CJVC is 8,315 from KCDNS. Position: 17273,15693
+CKF is 287,-20 from TDR. Position: 17020,15413
+CPPG is at 11263,9416. Position: unknown
+CTPSTS is at 17471,15245. Position: 17471,15245
+CV is at 17543,16185. Position: 17543,16185
+CWPPR is between RRDQ and FWVGFV. Position: unknown
+         19,-300 from SWBQFV
+D is between JFV and NS. Position: 16744,15392
+DCH is 204,-191 from SFQ. Position: unknown
+DGCJWP is 294,-50 from NK. Position: 18283,15331
+DGN is -87,-19 from NVN. Position: unknown
+       -87,-19 from BBWWJD
+DH is between JMRKB and GFK. Position: 17646,15177
+DHSBQ is at 17650,15285. Position: 17650,15285
+DJ is between PMWS and VWB. Position: unknown
+DMV is between RW and W. Position: 18296,15551
+DNBTND is at 10296,10872. Position: unknown
+DNPTG is 243,-229 from DNBTND. Position: unknown
+         between DMQGNB and HDMHNJ
+DQJ is at 12127,10977. Position: unknown
+       between BFCFP and RTFTMW
+DQJS is 100,84 from HVJNJ. Position: 18249,15941
+DRKJ is 38,-83 from QDT. Position: unknown
+        281,-32 from HRJH
+DRTDF is -128,34 from MTCTV. Position: 17621,15384
+DSKKW is between SRBBCT and NRWHJ. Position: unknown
+         between NQD and JSDGDV
+DSWPN is at 17301,15240. Position: 17301,15240
+F is at 17305,16090. Position: 17305,16090
+FCPHR is at 10368,10951. Position: unknown
+         between HRH and MWPB
+FD is between G and HKMJ. Position: 17954,15808
+FDCPD is at 10508,10757. Position: unknown
+FDD is at 9778,12002. Position: unknown
+FDPV is -266,-214 from KDJ. Position: unknown
+        -266,-214 from DRPJK
+FFRCWB is 336,7 from PGKGP. Position: unknown
+          336,7 from MK
+FFRD is between GVD and FVKMF. Position: 17987,15697
+FGDB is -6,-111 from TVTF. Position: unknown
+FGKSQ is -103,123 from SJB. Position: 17550,15609
+FGSGPF is at 18232,15894. Position: 18232,15894
+FKBVV is at 17506,15513. Position: 17506,15513
+FKW is -174,-234 from V. Position: 18205,15276
+FMGJFR is -361,-278 from QCSRJN. Position: unknown
+FMWNJR is -207,-120 from SRWK. Position: 17637,15670
+FN is between DHSBQ and KTWNHF. Position: 17841,15153
+FNP is 188,-1 from MJGKMR. Position: 17348,15121
+FPWDMS is at 10299,11174. Position: unknown
+FQKFVV is 220,-91 from BBB. Position: unknown
+          -80,-203 from KWDFC
+FR is at 10794,10623. Position: unknown
+FTWS is at 17265,15284. Position: 17265,15284
+FVKMF is at 18122,15638. Position: 18122,15638
+FVQ is at 17323,15701. Position: 17323,15701
+G is 141,227 from FFRD. Position: 18128,15924
+GBCVW is between FMWNJR and F. Position: 17471,15880
+GBGHW is 216,173 from RNKH. Position: unknown
+         143,-118 from MDPTP
+GBH is at 17449,15475. Position: 17449,15475
+GCCBGF is at 18265,15745. Position: 18265,15745
+GCMKNH is at 17299,15047. Position: 17299,15047
+GDFS is at 17141,15686. Position: 17141,15686
+GFJNJ is 149,-37 from NJM. Position: unknown
+         between KMHKB and JBQ
+GFK is between FN and KN. Position: 17648,15204
+GFM is 53,-145 from FDCPD. Position: unknown
+GHHF is -37,-25 from FGDB. Position: unknown
+        -37,-25 from NNR
+GHP is 298,118 from HRBWKG. Position: unknown
+GJQQF is at 16640,15161. Position: 16640,15161
+GJT is at 13078,10355. Position: unknown
+GNQBS is 9,-178 from RBBR. Position: unknown
+         9,-178 from MVGJG
+GP is at 11151,10200. Position: unknown
+      between BCP and TV
+GPHSJ is -48,-137 from PGBPJQ. Position: unknown
+         between HNCHB and NDDVF
+GPW is -272,-11 from NGWTGC. Position: 16722,15474
+GSH is at 16958,14928. Position: 16958,14928
+GTGVJB is at 17125,15145. Position: 17125,15145
+GTKK is 176,284 from BVTKMW. Position: unknown
+        176,284 from DMMNC
+GVD is at 17852,15756. Position: 17852,15756
+GVF is at 17466,15653. Position: 17466,15653
+GVPMT is -155,142 from QJKPTJ. Position: 17250,15076
+H is between DQJS and QCN. Position: 18335,15815
+HBW is -154,-150 from TVNV. Position: unknown
+HCN is at 9544,10333. Position: unknown
+HDKRCW is -57,-107 from RPSWWC. Position: 17128,15973
+HKMJ is between TTNWKR and DRTDF. Position: 17780,15692
+HKMVD is between RBG and GJT. Position: unknown
+         at 12860,10569
+HKNTBR is at 11181,10062. Position: unknown
+          -69,-223 from BSHQJ
+HNK is at 10754,11138. Position: unknown
+HQNSVR is at 10771,10683. Position: unknown
+HRBWKG is at 11688,10408. Position: unknown
+          between GKCGG and VDFDND
+HV is -179,125 from PFNVK. Position: 18046,15708
+HVJNJ is at 18149,15857. Position: 18149,15857
+J is 262,39 from NNR. Position: unknown
+     between JNF and QRH
+JF is 213,-317 from MSRKP. Position: 18213,15441
+JFV is at 16759,15515. Position: 16759,15515
+JG is between NRQC and RM. Position: unknown
+      between FSWTV and RC
+      between NG and JJHMB
+JGBKN is between NTMPM and MH. Position: 17257,15526
+JGN is 403,134 from PWG. Position: unknown
+       -201,82 from DKHR
+JHQC is at 10707,10802. Position: unknown
+JJPFHS is 414,-195 from RQ. Position: 17732,15416
+JMRKB is 149,-415 from MJRFWH. Position: 17644,15150
+JNJWG is between DMV and BFTGT. Position: 18200,15545
+JPC is between FKBVV and MSN. Position: 17787,15743
+JPGC is between RTNK and QR. Position: 17651,15375
+JRC is at 10586,10871. Position: unknown
+       between QVDTP and HR
+JRN is between KHWF and QGSKV. Position: 17740,15157
+JTTTGK is at 10498,10862. Position: unknown
+JVJPQT is at 9820,9771. Position: unknown
+          -241,54 from CMKRQN
+JWPF is at 10591,11134. Position: unknown
+        -83,-303 from MDCWS
+K is between P and JJPFHS. Position: 17544,15321
+KC is -55,188 from BTSKMW. Position: 18317,15470
+KCDNS is between JGBKN and WFCJT. Position: 17265,15378
+KCP is at 17120,15535. Position: 17120,15535
+KDG is at 17895,15971. Position: 17895,15971
+KFWT is between GPHSJ and VMGRVV. Position: unknown
+        -199,-47 from DPGFBN
+        between JRJDQS and JQN
+KGGDG is at 10484,8850. Position: unknown
+KHWF is between PMFV and SH. Position: 17637,15438
+KKFJV is at 11496,11098. Position: unknown
+KKWM is at 11592,11132. Position: unknown
+        between KKFJV and RQVDTG
+KN is between RBK and NKWV. Position: 17455,15255
+KRBVKD is between FNP and GJQQF. Position: 16994,15141
+KRD is between T and CTPSTS. Position: 17590,15105
+KSMP is -286,181 from NMHT. Position: unknown
+        between WCJ and BG
+KTWNHF is at 18032,15021. Position: 18032,15021
+MCSM is 90,-137 from SJHBH. Position: 17764,15069
+MDC is 375,-45 from WSHSK. Position: unknown
+       375,-45 from PDMW
+MDDMH is 49,-68 from HQNSVR. Position: unknown
+         49,-68 from FRKGD
+MGJV is -145,68 from WFJKD. Position: unknown
+        -219,317 from PQV
+MGTPRP is 95,77 from PCJN. Position: unknown
+MH is between JRN and KCP. Position: 17430,15346
+MHDTR is between GTGVJB and WWPQ. Position: 17185,15130
+MHFBGD is -119,140 from NHQ. Position: unknown
+          between RKJCF and NPNQNP
+MJGKMR is at 17160,15122. Position: 17160,15122
+MJNFQ is -195,141 from QKFR. Position: unknown
+MJRFWH is at 17495,15565. Position: 17495,15565
+MMJM is at 17296,15189. Position: 17296,15189
+MPBGSC is 351,-91 from PKMM. Position: unknown
+          351,-91 from FFBT
+MPCW is at 11127,9726. Position: unknown
+        between QVNR and HNTHRG
+MQG is at 11022,10275. Position: unknown
+       164,5 from PQ
+MSF is -27,16 from BJW. Position: unknown
+       between HDTP and DF
+MSN is between SWSQQ and MVCQ. Position: 18068,15973
+MSRKP is between HV and FD. Position: 18000,15758
+MTCTV is between QB and R. Position: 17749,15350
+MVCQ is -88,-65 from FGSGPF. Position: 18144,15829
+NCQT is at 12417,10684. Position: unknown
+        between JGVVF and QJJJSM
+NF is -68,-95 from NNN. Position: 17666,15559
+NFGKR is at 10686,11145. Position: unknown
+         -46,247 from KDVGCS
+NFPNM is at 10319,10094. Position: unknown
+         -190,-65 from BQJCV
+NGWTGC is at 16994,15485. Position: 16994,15485
+NJRWQQ is -74,-336 from NWMFH. Position: unknown
+          between GMJB and QVMBD
+NK is 108,-130 from BNSN. Position: 17989,15381
+NKWV is between GVF and VSS. Position: 17567,15370
+NMKBQ is between CCTNQ and DH. Position: 17462,15376
+NMWPN is at 10929,10453. Position: unknown
+         391,-161 from VFN
+NNN is -53,-89 from JPC. Position: 17734,15654
+NS is between SPVH and SVQ. Position: 16729,15269
+NTMPM is 1,-100 from S. Position: 17084,15706
+NW is -329,-168 from VD. Position: unknown
+NWK is 218,13 from TKNWWB. Position: 17679,15503
+NWMFH is at 10448,9408. Position: unknown
+P is between GVPMT and NMKBQ. Position: 17356,15226
+PBSMR is between MCSM and CD. Position: 17488,15130
+PBTWT is between QVT and WH. Position: unknown
+         377,51 from CTMW
+PFB is -132,222 from GP. Position: unknown
+PFNVK is at 18225,15583. Position: 18225,15583
+PGKGP is at 9865,11274. Position: unknown
+PJJHK is between VP and SMTCK. Position: unknown
+         between BNMHT and SMHM
+PKNFK is -292,-155 from GBH. Position: 17157,15320
+PM is 30,-28 from KDG. Position: 17925,15943
+PMFV is between VWMRRK and FVQ. Position: 17595,15530
+PMWTRT is between WSKJN and DSWPN. Position: 17335,15286
+PNFF is between QTW and QTCCDB. Position: unknown
+        between CCGCF and GHGTF
+PPH is at 10942,10926. Position: unknown
+       between JHJPHG and HNK
+PSM is at 13019,10779. Position: unknown
+       between SRCSDK and HVVPP
+PSS is 105,-34 from K. Position: 17649,15287
+PT is 47,-149 from VG. Position: unknown
+      47,-149 from HQRNGR
+PTBNN is between PMWTRT and PKNFK. Position: 17246,15303
+PTVTJT is 115,27 from MHDTR. Position: 17300,15157
+PVSQHV is at 17421,14996. Position: 17421,14996
+PWHM is -73,95 from MGTPRP. Position: unknown
+        -73,95 from KBMTFP
+Q is -285,191 from VSSJWF. Position: 17165,15342
+QB is 27,257 from PBSMR. Position: 17515,15387
+QC is 75,277 from BQQPSJ. Position: 17038,15639
+QCN is 185,153 from SDPNGB. Position: 18421,15689
+QF is 204,-171 from RMQBV. Position: unknown
+      204,-171 from QTS
+QGSKV is -289,-292 from TNMKT. Position: 17843,14876
+QJKPTJ is between GSH and B. Position: 17405,14934
+QKFR is at 10560,11453. Position: unknown
+QKNM is between MMJM and WNKV. Position: 17272,15234
+QQMG is -192,-96 from RNC. Position: unknown
+        -192,-96 from JHJPHG
+        between KBBG and MMVTN
+QQWTC is at 10428,10661. Position: unknown
+         between DCQHB and MB
+QR is at 17612,15351. Position: 17612,15351
+QSD is at 12214,10929. Position: unknown
+QTCCDB is at 10943,10019. Position: unknown
+QTW is at 11499,10103. Position: unknown
+QVSSFB is -190,-324 from DQJ. Position: unknown
+          -190,-324 from KHPMB
+QW is at 11155,9328. Position: unknown
+      between DRKJ and BTPNPJ
+R is -289,-39 from VNB. Position: 17983,15313
+RBK is between FTWS and PVSQHV. Position: 17343,15140
+RFH is between FGKSQ and NF. Position: 17608,15584
+RFHB is between QKNM and SKJ. Position: 17310,15197
+RMWDKW is at 10219,10462. Position: unknown
+          32,-34 from HWCJ
+RNKH is at 11479,10362. Position: unknown
+RPSWWC is at 17185,16080. Position: 17185,16080
+RQ is between Q and GBCVW. Position: 17318,15611
+RQS is at 10697,10462. Position: unknown
+       between WQMV and BRFTC
+RTNK is at 17690,15399. Position: 17690,15399
+RVM is at 17888,15187. Position: 17888,15187
+RVVFCC is at 10344,9901. Position: unknown
+RW is at 18245,15515. Position: 18245,15515
+RWR is at 10000,10387. Position: unknown
+S is between HDKRCW and QC. Position: 17083,15806
+SBJ is at 10188,11003. Position: unknown
+       214,-71 from CCGHD
+SC is between KRBVKD and BWGG. Position: 16996,15053
+SD is at 9781,11346. Position: unknown
+SDPNGB is -29,-209 from GCCBGF. Position: 18236,15536
+SFSD is 121,-26 from SD. Position: unknown
+        121,-26 from NKR
+SH is at 17679,15346. Position: 17679,15346
+SHOVEL is between NWK and JF. Position: 17946,15472
+SJB is at 17653,15486. Position: 17653,15486
+SJHBH is 112,-75 from CF. Position: 17674,15206
+SKJ is at 17348,15160. Position: 17348,15160
+SMHM is at 11203,9911. Position: unknown
+SMK is -45,-264 from BBFH. Position: unknown
+       -45,-264 from JHHNF
+SPNRFC is at 10168,10022. Position: unknown
+          between QCJM and GVCN
+SPVH is at 16794,15638. Position: 16794,15638
+SRBBCT is at 11445,10476. Position: unknown
+SRQP is at 10890,10157. Position: unknown
+        between NFPBPQ and QVNR
+SRWK is -81,-153 from PM. Position: 17844,15790
+SVQ is at 16664,14900. Position: 16664,14900
+SW is at 10519,11471. Position: unknown
+SWSQQ is at 17992,16117. Position: 17992,16117
+T is at 17709,14965. Position: 17709,14965
+TDR is between GPW and D. Position: 16733,15433
+TG is between CKF and SC. Position: 17008,15233
+TGTDV is 224,-296 from RWR. Position: unknown
+         between CQQJMG and JVPMVN
+THVQH is between JPGC and GCMKNH. Position: 17475,15211
+TKC is at 9942,10049. Position: unknown
+       200,-66 from NMFHSM
+TKNWWB is between CJVC and PSS. Position: 17461,15490
+TM is at 10088,9423. Position: unknown
+      between TGQN and KTCDR
+TN is at 18544,15019. Position: 18544,15019
+TNMKT is at 18132,15168. Position: 18132,15168
+TTNWKR is between CV and H. Position: 17939,16000
+TWC is at 10067,11094. Position: unknown
+TWN is at 17416,15149. Position: 17416,15149
+V is at 18379,15510. Position: 18379,15510
+VJGJJ is at 11348,10988. Position: unknown
+         between HTCFGP and PNQJP
+VN is at 9512,9805. Position: unknown
+VNB is between CG and DGCJWP. Position: 18272,15352
+VP is at 11499,10057. Position: unknown
+VPG is at 10592,9127. Position: unknown
+       between QCTK and KGGDG
+       25,146 from TTTV
+VSS is at 17668,15087. Position: 17668,15087
+VSSJWF is between KRD and RFHB. Position: 17450,15151
+VTGKB is at 11395,10430. Position: unknown
+         between HVQ and VV
+VWMRRK is between RVM and C. Position: 17867,15359
+W is at 18347,15587. Position: 18347,15587
+WCJSQ is at 10004,10706. Position: unknown
+WCRRR is at 10739,10475. Position: unknown
+WDP is at 11291,11123. Position: unknown
+       121,-145 from BHQ
+WFCJT is between PTVTJT and PTBNN. Position: 17273,15230
+WFJKD is at 9601,11521. Position: unknown
+WFRV is at 17934,15282. Position: 17934,15282
+WGK is between CBCFKB and WPPDPP. Position: unknown
+WK is at 17897,15499. Position: 17897,15499
+WKV is 199,-261 from FPWDMS. Position: unknown
+       199,-261 from VKVH
+WNKV is at 17248,15279. Position: 17248,15279
+WPPDPP is at 10561,10348. Position: unknown
+WSHSK is at 11187,11182. Position: unknown
+WSKJN is at 17369,15332. Position: 17369,15332
+WWPQ is at 17245,15115. Position: 17245,15115
+
+SHOVEL is between NWK and JF. Position: 17946,15472
+X is unknown.
