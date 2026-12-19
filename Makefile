@@ -1,5 +1,5 @@
 
-CXXFLAGS = -std=c++20 -Wall -Wextra -Werror -pedantic -g
+CXXFLAGS = -std=c++20 -Wall -Wextra -Werror -pedantic -g -O3
 CFLAGS = -std=c99 -Wall -Wextra -Werror -pedantic -g
 
 main : main.cpp
